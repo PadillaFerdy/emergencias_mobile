@@ -1,193 +1,114 @@
-# Emergencias Vehiculares - Aplicación Móvil
+Emergencias Vehiculares – Aplicación Móvil
+Descripción
 
-## 📱 Descripción
+Aplicación móvil desarrollada en Flutter para la gestión de emergencias vehiculares. Permite autenticación de usuarios, administración de vehículos y reporte de incidentes en tiempo real mediante integración con un backend en FastAPI.
 
-Aplicación móvil Flutter para la plataforma inteligente de emergencias vehiculares. Permite a los usuarios registrarse, gestionar sus vehículos y reportar incidentes de emergencia en tiempo real.
+Funcionalidades
 
-## ✨ Características
+Autenticación
 
-### CU1: Autenticación
-- ✅ Login de usuarios existentes
-- ✅ Registro de nuevos clientes
-- ✅ Validación de email y contraseña
-- ✅ Almacenamiento seguro de tokens JWT
+Inicio de sesión y registro
+Validación de credenciales
+Gestión segura de tokens JWT
 
-### CU5: Gestión de Vehículos
-- ✅ Listar vehículos registrados
-- ✅ Agregar nuevos vehículos
-- ✅ Editar información de vehículos
-- ✅ Eliminar vehículos
+Gestión de Vehículos
 
-### CU7: Reporte de Incidentes
-- ✅ Reportar emergencias vehiculares
-- ✅ Especificar tipo de incidente
-- ✅ Proporcionar ubicación y descripción
-- ✅ Notificaciones en tiempo real
+Registro, edición y eliminación
+Listado de vehículos asociados al usuario
 
-## 🏗️ Estructura del Proyecto
+Reporte de Incidentes
 
-```
+Creación de reportes de emergencia
+Selección de tipo de incidente
+Envío de ubicación y descripción
+Arquitectura del Proyecto
 lib/
-├── main.dart                          # Punto de entrada
+├── main.dart
 ├── config/
-│   └── api_config.dart               # Configuración de API
-├── core/
-│   └── services/
-│       ├── auth_service.dart         # Servicio de autenticación
-│       └── storage_service.dart      # Almacenamiento local
-├── data/
-│   ├── models/                       # Modelos de datos
-│   └── repositories/                 # Repositorios
-└── presentation/
-    └── screens/
-        ├── splash_screen.dart
-        ├── login_screen.dart
-        ├── register_screen.dart
-        ├── home_screen.dart
-        ├── vehicles_screen.dart
-        └── incidents_screen.dart
-```
+├── core/services/
+├── data/models/
+├── data/repositories/
+└── presentation/screens/
 
-## 🔧 Instalación
+Estructura organizada por capas: configuración, servicios, datos y presentación.
 
-### Requisitos
-- Flutter 3.0+
-- Dart 3.0+
-- Android SDK (para dispositivos Android)
-- Xcode (para dispositivos iOS)
-
-### Pasos
-
-1. **Clonar el repositorio**
-```bash
+Requisitos
+Flutter 3.x
+Dart 3.x
+Android SDK o Xcode
+Instalación
 git clone <repo-url>
 cd emergencias-mobile
-```
-
-2. **Instalar dependencias**
-```bash
 flutter pub get
-```
-
-3. **Configurar el servidor backend**
-
-Editar `lib/config/api_config.dart`:
-
-```dart
-// Para desarrollo local:
-// Android Emulator: 10.0.2.2:8000
-// iOS Simulator: 127.0.0.1:8000
-// Dispositivo físico: <IP-DEL-SERVIDOR>:8000
-
-static const String backendUrl = 'http://192.168.1.100:8000';
-```
-
-4. **Ejecutar la aplicación**
-
-```bash
-# Ejecutar en dispositivo conectado
 flutter run
 
-# Ejecutar en emulador específico
-flutter run -d <device-id>
+Configurar la URL del backend en:
 
-# Ejecutar en release
-flutter run --release
-```
-
-## 📦 Dependencias Principales
-
-- **Provider**: State management
-- **Dio**: HTTP client
-- **Shared Preferences**: Almacenamiento local
-- **Flutter BLoC**: Gestión de estado avanzada
-
-## 🔐 Seguridad
-
-- ✅ Almacenamiento seguro de tokens JWT
-- ✅ HTTPS en producción
-- ✅ Validación de formularios
-- ✅ Manejo seguro de sesiones
-
-## 🌐 Conexión con Backend
-
-La aplicación se conecta con el backend FastAPI en:
-- **Base URL**: `http://localhost:8000` (desarrollo)
-- **Endpoints disponibles**:
-  - `/auth/login` - Login
-  - `/auth/register` - Registro
-  - `/usuarios` - Gestión de usuarios
-  - `/vehiculos` - Gestión de vehículos
-  - `/incidentes` - Gestión de incidentes
-
-## 📝 Variables de Entorno
-
-Crear archivo `.env` (si es necesario):
-
-```env
-BACKEND_URL=http://192.168.1.100:8000
-```
-
-## 🧪 Testing
-
-```bash
-flutter test
-```
-
-## 📱 Emuladores
-
-### Android Emulator
-```bash
-flutter emulators --launch Pixel_4_API_30
-```
-
-### iOS Simulator
-```bash
-open -a Simulator
-flutter run
-```
-
-## 🚀 Deployment
-
-### Android
-```bash
+lib/config/api_config.dart
+Tecnologías Principales
+Flutter
+Provider / BLoC
+Dio
+Shared Preferences
+Seguridad
+Manejo seguro de sesión
+Persistencia protegida de tokens
+Validación de formularios
+Uso de HTTPS en producción
+Build
 flutter build apk --release
-# o
 flutter build appbundle --release
-```
-
-### iOS
-```bash
 flutter build ios --release
-```
+Información
 
-## 📚 Documentación
+Proyecto académico – SI2 2026
+Universidad Autónoma Gabriel René Moreno# Emergencias Vehiculares – Aplicación Móvil
 
-- [Flutter Documentation](https://flutter.dev/docs)
-- [Dart Documentation](https://dart.dev/guides)
-- [Backend API Documentation](../emergencias-backend/README.md)
+## Descripción
 
-## 🤝 Contribución
+Aplicación móvil desarrollada en Flutter para la gestión de emergencias vehiculares. Permite la autenticación de usuarios, administración de vehículos y reporte de incidentes en tiempo real mediante integración con un backend en FastAPI.
 
-1. Crear una rama para tu feature (`git checkout -b feature/AmazingFeature`)
-2. Commit tus cambios (`git commit -m 'Add some AmazingFeature'`)
-3. Push a la rama (`git push origin feature/AmazingFeature`)
-4. Abrir un Pull Request
+---
 
-## 👨‍💼 Autores
+## Funcionalidades
 
-- Grupo 25 - SI2 2026
-- Universidad Autónoma Gabriel René Moreno (UAGRM)
+### Autenticación
+- Inicio de sesión
+- Registro de usuarios
+- Validación de credenciales
+- Gestión segura de tokens JWT
 
-## 📄 Licencia
+### Gestión de Vehículos
+- Registro de vehículos
+- Edición de información
+- Eliminación
+- Listado de vehículos asociados al usuario
 
-Este proyecto está bajo licencia MIT.
+### Reporte de Incidentes
+- Creación de reportes de emergencia
+- Selección del tipo de incidente
+- Envío de ubicación y descripción
 
-## ⚠️ Nota Importante
+---
 
-Esta es una aplicación en desarrollo para propósitos educativos. 
+## Arquitectura del Proyecto
 
-**Para conectar con el servidor local:**
-- En Android Emulator: usar `10.0.2.2` en lugar de `localhost`
-- En iOS Simulator: usar `127.0.0.1`
-- En dispositivo físico: usar la IP real de la máquina servidor
+
+lib/
+├── main.dart
+├── config/
+├── core/services/
+├── data/models/
+├── data/repositories/
+└── presentation/screens/
+
+
+Estructura organizada por capas: configuración, servicios, datos y presentación.
+
+---
+
+## Requisitos
+
+- Flutter 3.x
+- Dart 3.x
+- Android SDK o Xcode
